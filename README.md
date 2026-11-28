@@ -31,10 +31,10 @@
     <td width="42%" valign="top">
 
 ```text
-       /\         nazar@patna-node
+       /\         nazar@NazrulHodaNizami
       /  \        ----------------
      /\   \       OS: Fedora / Arch / Debian
     /      \      Host: Zero-to-One Builder
-   /   ,,   \     Location: Patna, Bihar, IN
+   /   ,,   \     Location: IN
   /   |  |  -\    Shell: bash / zsh
  /_-''    ''-_\   Focus: Systems, Web & Cloud
